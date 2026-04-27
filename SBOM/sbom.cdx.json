@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kronosnet.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "kronosnet",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "kronosnet"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c5e95a86fe999d0442c3155b9180fd7a0336e3fc08c20ab477f6e3bb44c908d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7df48f4a5e589d2702118bee452112b62e726dee6831c9941a6e6e5abb54f226"
+        }
+      ],
+      "purl": "pkg:rpm/kronosnet@1.32-1",
+      "type": "library",
+      "version": "1.32-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "088b237a7539554efac760321bf616f39e0e6651879a0000e4d3e2294e8bfe87"
+        }
+      ],
+      "name": "kronosnet-1.32.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://kronosnet.org/releases/kronosnet-1.32.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "kronosnet-1.32.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://kronosnet.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "kronosnet",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "kronosnet"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c5e95a86fe999d0442c3155b9180fd7a0336e3fc08c20ab477f6e3bb44c908d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7df48f4a5e589d2702118bee452112b62e726dee6831c9941a6e6e5abb54f226"
+        }
+      ],
+      "purl": "pkg:rpm/kronosnet@1.32-1",
+      "type": "library",
+      "version": "1.32-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

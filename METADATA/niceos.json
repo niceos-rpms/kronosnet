@@ -1,0 +1,123 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:kronosnet:kronosnet:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bzip2-devel",
+      "gcc",
+      "libnl3-devel",
+      "libqb-devel",
+      "lksctp-tools-devel",
+      "lz4-devel",
+      "lzo-devel",
+      "make",
+      "nss-devel",
+      "openssl-devel",
+      "systemd-rpm-macros",
+      "xz-devel",
+      "zlib-devel",
+      "zstd-devel"
+    ],
+    "Requires": [
+      "kronosnet(x86-64) = 1.32-1",
+      "libknet1(x86-64) = 1.32-1",
+      "libknet1-compress-bzip2-plugin(x86-64) = 1.32-1",
+      "libknet1-compress-lz4-plugin(x86-64) = 1.32-1",
+      "libknet1-compress-lzma-plugin(x86-64) = 1.32-1",
+      "libknet1-compress-lzo2-plugin(x86-64) = 1.32-1",
+      "libknet1-compress-plugins-all(x86-64) = 1.32-1",
+      "libknet1-compress-zlib-plugin(x86-64) = 1.32-1",
+      "libknet1-compress-zstd-plugin(x86-64) = 1.32-1",
+      "libknet1-crypto-nss-plugin(x86-64) = 1.32-1",
+      "libknet1-crypto-openssl-plugin(x86-64) = 1.32-1",
+      "libknet1-crypto-plugins-all(x86-64) = 1.32-1",
+      "libnozzle1(x86-64) = 1.32-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/kronosnet@1.32-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7df48f4a5e589d2702118bee452112b62e726dee6831c9941a6e6e5abb54f226",
+  "metadata_format": 2,
+  "package_dir": "kronosnet",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/kronosnet.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "kronosnet-1.32.tar.xz",
+        "gost12": "d3e0ece221e72f338304ff04cfd5b8ad087b5a2255835540de43af32f9b59372",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "kronosnet-1.32.tar.xz",
+        "remote_url": "https://kronosnet.org/releases/kronosnet-1.32.tar.xz",
+        "sha256": "088b237a7539554efac760321bf616f39e0e6651879a0000e4d3e2294e8bfe87",
+        "size": 497012,
+        "token": "https://kronosnet.org/releases/kronosnet-1.32.tar.xz",
+        "wanted": "kronosnet-1.32.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.32-1",
+    "gost12": "e92fdbfda5553f85fb58602113dcf4f08fd348b5c0c490e86beb5ff073bf3aba",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "kronosnet",
+    "preprocessed_sha256": "077f8e6150bcbe8835a4adfd28ce8288df3790a391fd343c455c6afd1b6ea0e4",
+    "release": "1",
+    "sha256": "c5e95a86fe999d0442c3155b9180fd7a0336e3fc08c20ab477f6e3bb44c908d3",
+    "summary": "Multipoint-to-multipoint VPN daemon",
+    "url": "https://kronosnet.org",
+    "version": "1.32"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "kronosnet.org"
+    ]
+  }
+}
